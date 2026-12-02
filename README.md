@@ -6,7 +6,7 @@ Senior Full-Stack Engineer based in Warsaw, Poland. I build TypeScript products 
 
 | Project | What to look at |
 | --- | --- |
-| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | Next.js dashboard and NestJS API with PostgreSQL, Prisma, BullMQ, Socket.IO, Twilio Voice, and Google Calendar. |
+| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | NestJS and Next.js app with PostgreSQL, Redis/BullMQ, Socket.IO, Stripe and PayPal billing, Twilio Voice, Google Calendar, and a local LangChain Knowledge Assistant. |
 | [RAG](https://github.com/Oleksandr-Kazachkov-dev/RAG) | NestJS document Q&A backend with hybrid retrieval, streamed answers, citation checks, and offline evaluation. |
 | [RAG Frontend](https://github.com/Oleksandr-Kazachkov-dev/RAG-front) | React, TypeScript, and Vite frontend for the document Q&A API. |
 | [NestFull](https://github.com/Oleksandr-Kazachkov-dev/NestFull) | NestJS and MongoDB sample API for users and books, with Swagger and a local Docker Compose setup. |
