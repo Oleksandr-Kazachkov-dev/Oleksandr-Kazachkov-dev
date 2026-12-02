@@ -13,12 +13,15 @@ Senior Full-Stack Engineer based in Warsaw, Poland. I build TypeScript products 
 
 ## Core skills
 
-- **Backend and data** — TypeScript, Node.js, NestJS, REST, OpenAPI, PostgreSQL, Prisma, TypeORM, MongoDB, Redis, BullMQ.
-- **Frontend** — React, Next.js, Vue.js, Redux Toolkit and RTK Query, Zustand, Tailwind CSS.
-- **Real-time systems** — Socket.IO, WebSockets, server-sent events, Twilio Voice, WebRTC, Agora live streaming.
-- **Business integrations** — Google Calendar and Google Workspace/Gmail API, Stripe subscriptions, PayPal payments, idempotent webhooks, HubSpot, Odoo ERP, Firebase.
-- **Applied AI** — LLM integration, RAG, Ollama, LangChain, Qdrant, Neo4j, hybrid retrieval, citation grounding, offline evaluation.
-- **Cloud and quality** — AWS S3, EC2, ECS and Lambda, Docker, Docker Compose, Kubernetes development workflows, GitHub Actions, GitLab CI, Jest, Vitest, Supertest.
+- **Primary stack** — TypeScript, JavaScript, Node.js, NestJS, React, Next.js, PostgreSQL, Prisma.
+- **Frontend** — Vue.js, Redux Toolkit, RTK Query, Zustand, Tailwind CSS, Flowbite, React Hook Form, Zod, SSR and CSR.
+- **Backend and data** — Express.js, REST, OpenAPI/Swagger, SQL, TypeORM, MongoDB, Redis, BullMQ, Kafka, RabbitMQ, database migrations, indexing, transactions, query and memory optimization.
+- **Real-time, voice and video** — WebSockets, Socket.IO, SSE, Twilio Voice, WebRTC, IVR and SIP, Agora live video and chat, Chrome extension integration.
+- **Business APIs and payments** — Google Workspace/Gmail API with delegated access, Google Calendar and Meet, Stripe subscriptions and one-time payments, PayPal, HubSpot, Odoo ERP, Firebase Authentication and notifications, FlightScope, GA4.
+- **API design and reliability** — JWT, OAuth 2.0, RBAC, webhook signature verification, idempotency, retries, event-driven workflows and transactional outbox.
+- **Applied AI and RAG** — LLM API integration, AI agents, prompt engineering, Ollama, LangChain, Qdrant, Neo4j, MinIO, embeddings, BM25 and vector search, reciprocal rank fusion, citation grounding, offline evaluation and on-premises deployment. Claude Code and Codex for AI-assisted development.
+- **Testing, cloud and delivery** — Jest, Vitest, Supertest, API integration tests, GitHub Actions, GitLab CI, Docker, Docker Compose, Kubernetes pod-based development and tooling, AWS (S3, EC2, ECS, Lambda, SES, CloudWatch), GCP, Sentry and Grafana.
+- **Engineering ownership** — system design, end-to-end feature delivery, code reviews, technical documentation and mentoring.
 
 ## Commercial experience
 
