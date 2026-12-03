@@ -6,9 +6,9 @@ Senior Full-Stack Engineer based in Warsaw, Poland. I build TypeScript products 
 
 | Project | What to look at |
 | --- | --- |
-| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | NestJS and Next.js app with PostgreSQL, Redis/BullMQ, Socket.IO, Stripe and PayPal billing, Twilio Voice, Google Calendar, and a local LangChain Knowledge Assistant. |
-| [RAG](https://github.com/Oleksandr-Kazachkov-dev/RAG) | NestJS document Q&A backend with hybrid retrieval, streamed answers, citation checks, and offline evaluation. |
-| [RAG Frontend](https://github.com/Oleksandr-Kazachkov-dev/RAG-front) | React, TypeScript, and Vite frontend for the document Q&A API. |
+| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | **Start here.** NestJS and Next.js product with transactional reservations, PostgreSQL, Redis/BullMQ, Socket.IO, and API integration tests. |
+| [Integrations Lab](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform/tree/main/projects/integrations-lab) | Standalone NestJS project for Twilio Voice, Google Workspace, provider webhooks, payment subscriptions, structured logging, and LangChain. |
+| Document Q&A · [NestJS backend](https://github.com/Oleksandr-Kazachkov-dev/RAG) · [React frontend](https://github.com/Oleksandr-Kazachkov-dev/RAG-front) | Local Ollama inference, Qdrant hybrid retrieval, streamed answers with citations, and offline evaluation. |
 | [NestFull](https://github.com/Oleksandr-Kazachkov-dev/NestFull) | NestJS and MongoDB sample API for users and books, with Swagger and a local Docker Compose setup. |
 
 ## Core skills
