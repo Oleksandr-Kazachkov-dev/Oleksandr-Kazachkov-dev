@@ -6,8 +6,8 @@ Senior Full-Stack Engineer based in Warsaw, Poland. I build TypeScript products 
 
 | Project | What to look at |
 | --- | --- |
-| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | **Start here.** NestJS and Next.js product with transactional reservations, PostgreSQL, Redis/BullMQ, Socket.IO, and API integration tests. |
-| [Integrations Lab](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform/tree/main/projects/integrations-lab) | Standalone NestJS project for Twilio Voice, Google Workspace, provider webhooks, payment subscriptions, structured logging, and LangChain. |
+| [Library Operations Platform](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform) | **Start here.** NestJS and Next.js product with transactional reservations, PostgreSQL, Redis/BullMQ, Socket.IO, API integration tests, and sandbox integrations for Stripe, PayPal, Twilio Voice, and Google Calendar. |
+| [Integrations Lab](https://github.com/Oleksandr-Kazachkov-dev/library-operations-platform/tree/main/projects/integrations-lab) | Standalone NestJS and Vue console for delegated Gmail metadata, HubSpot and Odoo contacts, Firebase token checks, Agora viewing, and launch-monitor CSVs. |
 | Document Q&A · [NestJS backend](https://github.com/Oleksandr-Kazachkov-dev/RAG) · [React frontend](https://github.com/Oleksandr-Kazachkov-dev/RAG-front) | Local Ollama inference, Qdrant hybrid retrieval, streamed answers with citations, and offline evaluation. |
 | [NestFull](https://github.com/Oleksandr-Kazachkov-dev/NestFull) | NestJS and MongoDB sample API for users and books, with Swagger and a local Docker Compose setup. |
 
